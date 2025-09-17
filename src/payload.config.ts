@@ -35,8 +35,9 @@ export default buildConfig({
     },
   }),
   globals: [Banner],
-  i18n: {
-    supportedLanguages: { en, de },
+  localization: {
+    locales: ['en', 'es', 'de'],
+    defaultLocale: 'en',
   },
   sharp,
   plugins: [
